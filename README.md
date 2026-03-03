@@ -6,6 +6,16 @@
 
 A standalone AI agent skill that provides a structured methodology for analyzing earnings call transcripts and extracting actionable investment insights. Works with Claude Code, Cursor, Codex, and any LLM-powered development environment that supports skill files.
 
+## Install
+
+```bash
+npx skills add FoundationalResearch/skills@earnings-call-analysis
+```
+
+Works with **Claude Code, Cursor, GitHub Copilot, Codex, Gemini, Windsurf**, and [20+ other agents](https://skills.sh).
+
+> Part of the [FoundationalResearch Skills](https://github.com/FoundationalResearch/skills) collection -- 14 professional financial analysis skills for AI agents.
+
 ## What This Skill Does
 
 This skill gives your AI assistant a professional-grade earnings call analysis framework. When activated, the agent follows a rigorous 7-step methodology to dissect quarterly results, management commentary, and analyst Q&A sessions -- producing a decision-ready investment summary.
@@ -47,7 +57,7 @@ A structured interpretation table for common guidance scenarios:
 | Widened range | Increased uncertainty, macro concerns |
 | Withdrew guidance | Significant uncertainty, red flag |
 
-## Installation
+## Also available on npm
 
 ```bash
 npm install @foundationalresearch/earningscallanalysis

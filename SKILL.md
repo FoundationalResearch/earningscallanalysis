@@ -1,9 +1,6 @@
 ---
 name: earnings-call-analysis
 description: Structured methodology for analyzing earnings call transcripts and extracting actionable insights
-metadata:
-  author: scrutari
-  version: "1.0"
 ---
 
 # Earnings Call Analysis
