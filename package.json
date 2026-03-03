@@ -1,0 +1,18 @@
+{
+  "name": "@foundationalresearch/earningscallanalysis",
+  "version": "1.0.0",
+  "description": "Earnings call analysis skill — structured methodology for analyzing earnings transcripts and extracting actionable insights",
+  "keywords": ["ai-skill", "financial-analysis", "earnings-call", "transcript-analysis", "quarterly-results", "llm", "claude", "cursor", "codex", "management-commentary"],
+  "author": "FoundationalResearch",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FoundationalResearch/earningscallanalysis.git"
+  },
+  "homepage": "https://github.com/FoundationalResearch/earningscallanalysis#readme",
+  "bugs": {
+    "url": "https://github.com/FoundationalResearch/earningscallanalysis/issues"
+  },
+  "files": ["SKILL.md", "references/", "README.md", "LICENSE"],
+  "type": "module"
+}
